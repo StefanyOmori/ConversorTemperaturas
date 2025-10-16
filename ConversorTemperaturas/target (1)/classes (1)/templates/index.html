@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<!--
+    <form th:action="@{/saudar}" method="post">
+        <label>Nome</label>
+        <input type="text" name="nome" placeholder="Digite seu nome" required>
+        <button type="submit">Enviar</button>
+    </form>
+    <p th:if="${nome != null}">Olá, <strong th:text="${nome}"></strong></p>
+
+    <br>-->
+
+    <form th:action="@{/conversor}" method="post">
+        <label>Celsius</label>
+        <input type="number" name="celsius" placeholder="Informe a temperatura em celsius" required>
+        <button type="submit">Enviar</button>
+    </form>
+    <p th:if="${fahrenheit != null}">Temperatura convertida em Fahrenheit <strong th:text="${fahrenheit}"></strong></p>
+
+</body>
+</html>
